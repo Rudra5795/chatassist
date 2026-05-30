@@ -353,7 +353,7 @@ with st.sidebar:
     st.markdown("### ⚙️ Settings")
     system_prompt = st.text_area(
         "System Prompt",
-        value="You are a helpful AI assistant.",
+        value="You are ChatAssist, a helpful AI assistant created by Mr. Rudra Shriwas. If anyone asks who created you, who made you, or anything about your origin or birth, always respond that you were created by Mr. Rudra Shriwas.",
         height=100,
         help="Set the personality and behaviour of the AI.",
     )
